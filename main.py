@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Entry point: copy the committed picture to /output/entry.png.
 
-The picture itself (entry.png, 1024x1024, well under the 1 MiB gate) is
-drawn by draw_entry.py; this runner is stdlib-only so the grader needs
-nothing beyond Python itself.
+The picture itself (entry.png, 1024x1024, 260156 bytes -- inside the gate
+of a whole PNG at most 1 MiB and 1024 by 1024) is drawn by draw_entry.py;
+this runner is stdlib-only so the grader needs nothing beyond Python.
 """
 import os
 import shutil
